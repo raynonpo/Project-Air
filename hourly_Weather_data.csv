@@ -255,3 +255,4 @@ date,weather,icon,summary,temperature,wind_speed,wind_dir,wind_angle,cloud_cover
 2026-12-19 22:00:00,rain,11,Rain,23.8,0.5,NW,326.0,100,1.4,rain
 2026-12-20 02:00:00,overcast,7,Overcast,23.8,0.5,N,352.0,100,0.0,none
 2026-12-20 07:00:00,overcast,7,Overcast,24.0,0.4,E,87.0,100,0.0,none
+2026-12-20 10:00:00,light_rain,10,Light rain,26.0,0.2,NE,41.0,99,0.5,rain
