@@ -271,3 +271,4 @@ date,weather,icon,summary,temperature,wind_speed,wind_dir,wind_angle,cloud_cover
 2026-12-24 02:00:00,partly_clear,28,Partly clear,24.0,0.8,NE,45.0,62,0.0,none
 2026-12-24 08:00:00,partly_sunny,4,Partly sunny,24.2,0.8,ENE,56.0,59,0.0,none
 2026-12-24 17:00:00,tstorm,14,Thunderstorm,28.8,1.2,WSW,253.0,39,0.5,rain
+2026-12-25 01:00:00,overcast,7,Overcast,24.5,0.4,NE,50.0,93,0.0,none
