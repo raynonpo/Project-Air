@@ -277,3 +277,4 @@ date,weather,icon,summary,temperature,wind_speed,wind_dir,wind_angle,cloud_cover
 2026-12-25 20:00:00,overcast,7,Overcast,25.8,0.0,ENE,74.0,100,0.0,none
 2026-12-26 04:00:00,rain,11,Rain,24.5,0.2,NE,37.0,100,1.4,rain
 2026-12-26 08:00:00,rain,11,Rain,24.2,0.3,NE,39.0,100,1.4,rain
+2026-12-26 17:00:00,rain,11,Rain,26.0,0.7,ENE,64.0,100,1.2,rain
