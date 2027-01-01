@@ -296,3 +296,4 @@ date,weather,icon,summary,temperature,wind_speed,wind_dir,wind_angle,cloud_cover
 2026-12-31 17:00:00,tstorm,14,Thunderstorm,27.0,0.4,NE,34.0,100,0.8,rain
 2027-01-01 03:00:00,rain,11,Rain,24.8,0.6,NE,52.0,94,2.1,rain
 2027-01-01 09:00:00,rain,11,Rain,25.0,1.5,SW,228.0,100,1.0,rain
+2027-01-01 18:00:00,rain,11,Rain,27.2,0.8,ESE,116.0,100,1.7,rain
