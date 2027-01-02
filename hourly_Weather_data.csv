@@ -299,3 +299,4 @@ date,weather,icon,summary,temperature,wind_speed,wind_dir,wind_angle,cloud_cover
 2027-01-01 18:00:00,rain,11,Rain,27.2,0.8,ESE,116.0,100,1.7,rain
 2027-01-02 03:00:00,rain,11,Rain,24.2,1.8,NE,53.0,100,2.4,rain
 2027-01-02 09:00:00,rain,11,Rain,25.0,1.5,NE,51.0,91,4.0,rain
+2027-01-02 17:00:00,rain_shower,13,Rain shower,31.2,2.8,ENE,62.0,80,1.2,rain
